@@ -1,6 +1,6 @@
 cask "aptistockx" do
-  version "3.1.0"
-  sha256 "68c04d29f73615d27cc02121d8cf48648da5e3dc1234a486b516c170d8d7db10"
+  version "3.1.1"
+  sha256 "94db1d31a06bdde6a26f24169d28d6f7c42615f661aace5a348c290c22c68fa1"
 
   url "https://downloads.aptistock.com/3.1/AptiStockX-#{version}-macOS-universal.dmg"
   name "AptiStockX"
